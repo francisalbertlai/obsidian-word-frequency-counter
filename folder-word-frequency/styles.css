@@ -1,0 +1,81 @@
+.fwf-container {
+  padding: 8px 10px;
+  overflow-y: auto;
+}
+
+.fwf-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.fwf-analyze-btn {
+  align-self: flex-start;
+}
+
+.fwf-meta {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.fwf-filter {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.fwf-empty {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  padding: 12px 4px;
+}
+
+.fwf-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.fwf-row {
+  display: grid;
+  grid-template-columns: minmax(70px, 30%) 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.fwf-row:hover {
+  background: var(--background-modifier-hover);
+}
+
+.fwf-word {
+  font-size: var(--font-ui-small);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
+}
+
+.fwf-bar-wrap {
+  height: 14px;
+  background: var(--background-secondary);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.fwf-bar {
+  height: 100%;
+  background: var(--interactive-accent);
+  border-radius: 3px;
+  transition: width 120ms ease;
+}
+
+.fwf-count {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  min-width: 3ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
