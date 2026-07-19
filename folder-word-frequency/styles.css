@@ -79,3 +79,46 @@
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
+
+/* ----- v1.1: tabs and network view ----- */
+
+.fwf-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.fwf-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.fwf-tab {
+  font-size: var(--font-ui-smaller);
+  padding: 2px 10px;
+}
+
+.fwf-tab.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.fwf-hint {
+  margin-bottom: 6px;
+}
+
+.fwf-canvas-wrap {
+  flex: 1;
+  min-height: 420px;
+  height: calc(100% - 90px);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--background-primary);
+}
+
+.fwf-canvas {
+  display: block;
+  cursor: grab;
+}

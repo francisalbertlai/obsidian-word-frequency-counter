@@ -1,7 +1,7 @@
 {
   "id": "folder-word-frequency",
   "name": "Folder Word Frequency",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minAppVersion": "1.0.0",
   "description": "Pick a folder, scan every note inside it, and see a bar chart of the most frequent words.",
   "author": "You + Claude",
